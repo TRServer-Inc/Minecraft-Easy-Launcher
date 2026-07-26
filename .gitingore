@@ -1,0 +1,32 @@
+## Visual Studio / C# Temporary Files & Folders
+*.user
+*.userosmat
+*.suo
+*.userprefs
+*.sln.docstates
+
+# Build Results (Derleme Çıktıları)
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# Visual Studio 2015/2017/2019/2022 Cache Folder
+.vs/
+
+# NuGet Packages
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+# User Settings / Cache
+*.Cache
+*.cache
+
+# App settings / Local testing files
+launcher_settings.json
