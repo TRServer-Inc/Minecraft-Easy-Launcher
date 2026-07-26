@@ -36,3 +36,18 @@ Bu proje açık kaynaklıdır ve tamamen ücretsizdir.
 
 
 PROJENİN HESAP ÇALMA GİBİ BİR AMACI YOKTUR. BİZ SİZİN MİCROSOFT HESAPLARINIZI GÖREMEYİZ!!
+
+
+## UYGULAMADAN GÖRÜNTÜLER
+
+
+<img width="503" height="592" alt="image" src="https://github.com/user-attachments/assets/9b9b2651-c703-4853-af62-042dec067a08" />
+<img width="502" height="591" alt="image" src="https://github.com/user-attachments/assets/f84ab194-d838-4344-88fa-debd08b435ef" />
+<img width="501" height="589" alt="image" src="https://github.com/user-attachments/assets/69ecf86a-0403-462d-91a5-b2712440f8a2" />
+
+
+
+
+
+
+
