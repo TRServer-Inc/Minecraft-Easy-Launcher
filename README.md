@@ -30,3 +30,9 @@ Gelişmiş Modrinth entegrasyonu sayesinde modları tarayıcıdan aramakla uğra
 ## 📄 Lisans
 
 Bu proje açık kaynaklıdır ve tamamen ücretsizdir.
+
+
+## NOT!
+
+
+PROJENİN HESAP ÇALMA GİBİ BİR AMACI YOKTUR. BİZ SİZİN MİCROSOFT HESAPLARINIZI GÖREMEYİZ!!
